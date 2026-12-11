@@ -1,0 +1,17 @@
+Information Security Policy
+
+All employees must use multi-factor authentication (MFA) for access to
+company systems, including email, VPN, and internal applications. Passwords
+must be at least 12 characters and rotated every 180 days.
+
+Laptops must have full-disk encryption enabled and automatically lock after
+5 minutes of inactivity. Company data may not be stored on personal
+devices or unapproved cloud storage services.
+
+Any suspected security incident, including phishing emails, lost devices,
+or unauthorized access, must be reported to the security team within 1 hour
+of discovery via the incident response hotline or the #security-incidents
+channel.
+
+Third-party vendors that access company data must complete a security
+review and sign a data processing agreement before integration.
